@@ -1,0 +1,19 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "category": "Fruit Trees",
+      "name": "Fruit Trees"
+    },
+    {
+      "id": "2",
+      "category": "Shade Trees",
+      "name": "Shade Trees"
+    },
+    {
+      "id": "3",
+      "category": "Ornamentals",
+      "name": "Ornamentals"
+    }
+  ]
+}

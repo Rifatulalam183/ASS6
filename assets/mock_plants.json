@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "id": "101",
+      "name": "Mango Tree",
+      "image": "assets/placeholder.png",
+      "description": "Sweet mango tree - productive and resilient.",
+      "price": 12.5,
+      "category": "Fruit Trees"
+    },
+    {
+      "id": "102",
+      "name": "Neem Tree",
+      "image": "assets/placeholder.png",
+      "description": "Medicinal neem tree with many benefits.",
+      "price": 8.0,
+      "category": "Shade Trees"
+    },
+    {
+      "id": "103",
+      "name": "Jackfruit Tree",
+      "image": "assets/placeholder.png",
+      "description": "Large fruit tree, excellent shade and yield.",
+      "price": 15.0,
+      "category": "Fruit Trees"
+    }
+  ]
+}
